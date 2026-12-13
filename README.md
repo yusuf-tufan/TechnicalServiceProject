@@ -29,3 +29,5 @@ A desktop application built with **C#** and **Windows Forms (.NET)** to manage d
 - **Design Approach:** Event-driven programming, input validation (`TryParse`), and reusable helper methods
 
 ---
+<img style="display: block;-webkit-user-select: none;margin: auto;cursor: zoom-in;background-color: hsl(0, 0%, 90%);transition: background-color 300ms;" src="https://github.com/yusuf-tufan/TechnicalServiceProject/blob/main/screenshots/1.png" width="400" height="200"><img style="display: block;-webkit-user-select: none;margin: auto;cursor: zoom-in;background-color: hsl(0, 0%, 90%);transition: background-color 300ms;" src="https://github.com/yusuf-tufan/TechnicalServiceProject/blob/main/screenshots/2.png" width="400" height="200">
+
